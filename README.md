@@ -102,8 +102,3 @@ python -m unittest test_mqtt
 Pop-Location
 ```
 
-## Entregables restantes para la sustentación
-
-El código y `pico_w/diagram.json` son la base del circuito. Aún debes abrirlo y probarlo en Wokwi, guardar capturas reales de la simulación, generar el ZIP del proyecto Wokwi y añadir los nombres/aportes del equipo en esta documentación. Si cargas credenciales en el editor de Wokwi, mantén el proyecto privado y excluye `pico_w/secrets.py` del ZIP compartido. No incluyas claves en capturas ni entregables.
-
-Más detalles del flujo, temas MQTT, datos y límites de seguridad: `documentation/architecture.md`.
