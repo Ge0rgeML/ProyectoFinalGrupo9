@@ -1,1 +1,6 @@
-paho-mqtt==2.2.0
+Por grupo 9 
+Wiston Franco
+Omar Navas
+Daniel Smith 
+Jorge Mendoza
+
