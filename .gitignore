@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.db
+backend/.env
+pico_w/secrets.py

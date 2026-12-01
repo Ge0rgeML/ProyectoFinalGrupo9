@@ -1,0 +1,5 @@
+Definición del circuito MineGuard para Wokwi: diagram.json
+
+Importa diagram.json en un proyecto nuevo de Raspberry Pi Pico W en Wokwi y
+añade los archivos fuente de MicroPython de esta carpeta. El proyecto antiguo
+de Smart Security no contiene el circuito actualizado de MineGuard.

@@ -1,0 +1,1 @@
+"""Paquete del servicio puente entre MQTT, SQLite y Adafruit IO."""
